@@ -3,7 +3,7 @@
 Servicio web de Inteligencia Artificial desarrollado para la asignatura **Computación en la Nube** (Ing. Asalia Zavala).
 
 ## 🔗 Enlace a la Aplicación en Producción
-👉 [Abrir aplicación en Streamlit Cloud](PENDIENTE_ENLACE)
+(https://agrocloud-ai-esc45x5dwvutjyyn2xz7hr.streamlit.app/)
 
 ## 📂 Contenido del Repositorio
 * `app.py`: Aplicación web en Streamlit con inferencia en tiempo real y protocolo de acción agrícola.
